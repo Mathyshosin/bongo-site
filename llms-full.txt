@@ -3533,3 +3533,97 @@ Questions fréquentes :
   Elle vient du lait, donc elle convient en général aux végétariens qui consomment des produits laitiers, mais pas aux végans. Elle n'est pas nécessaire si ton alimentation couvre ton total de protéines.
 - Dois-je prendre de la B12 si je suis végétarien ?
   Cela dépend de ce que tu manges. Les œufs et les laitages en apportent : si tu en manges peu, parles-en à un médecin ou à un diététicien. Pour une alimentation végane, un complément est nécessaire, à voir avec eux.
+
+# Alcool et musculation : une soirée ruine-t-elle tes progrès ?
+URL : https://bongoapp.fr/blog/alcool-et-musculation/
+Publié le 2026-11-29
+
+Alcool et musculation font mauvais ménage à forte dose, mais rien n'indique qu'une seule soirée efface des mois de travail. Chez 8 hommes actifs, environ 1,5 g d'alcool par kilo après l'effort a réduit la synthèse des protéines du muscle de 24 à 37 % (Parr et al., 2014). Le mieux reste de boire moins et loin de la séance.
+
+En bref :
+- Dans l'étude de Parr et al. (2014), la dose était forte : 1,5 g par kilo, soit environ 12 verres.
+- Résultat : 24 à 37 % de synthèse en moins dans les heures qui suivent, même avec des protéines.
+- L'étude est petite (8 hommes) et ne mesure pas le muscle gagné sur plusieurs mois.
+- Le lendemain, reprends simplement : repas, eau, sommeil et la séance suivante.
+
+## Que montre vraiment l'étude sur l'alcool et le muscle ?
+
+Une forte dose d'alcool, bue dans les heures qui ont suivi l'entraînement, a freiné la synthèse des protéines du muscle pendant les 8 heures mesurées. C'est le résultat de Parr et al. (2014), une étude sur alcool et musculation. Huit hommes actifs ont fait une séance combinant jambes et vélo, puis ont testé trois situations :
+
+ | | Après la séance | Synthèse des protéines du muscle
+
+ | 2 doses de 25 g de whey, sans alcool | Référence
+
+ | Alcool et 2 doses de 25 g de whey | 24 % plus bas
+
+ | Alcool et 2 doses de 25 g de glucides | 37 % plus bas
+
+Avec l'alcool, la synthèse restait quand même au-dessus du niveau de repos. Autrement dit, ta séance ne compte pas pour rien. Et prendre des protéines limitait une partie de la baisse, sans l'annuler.
+
+Il faut aussi garder les limites en tête :
+
+- Très petit groupe : 8 jeunes hommes actifs, donc rien de sûr pour les femmes ou pour les autres profils.
+
+- Une seule séance mesurée pendant 8 heures. L'étude n'a pas mesuré la récupération ni la prise de muscle sur le long terme.
+
+- Une dose importante, loin d'une bière entre amis.
+
+## Est-ce que ça veut dire qu'un verre annule ta séance ?
+
+Non, et cette étude ne permet pas de le dire. Elle a testé 1,5 g d'alcool par kilo, soit environ 12 verres selon les auteurs. Voici ce que cette dose représente selon ton poids, avec un verre standard français de 10 g d'alcool :
+
+ | | Ton poids | Dose de l'étude | En verres standards
+
+ | 60 kg | 90 g d'alcool | Environ 9
+
+ | 70 kg | 105 g d'alcool | Environ 10 à 11
+
+ | 80 kg | 120 g d'alcool | Environ 12
+
+Pour une ou deux consommations, on ne peut pas tirer de conclusion à partir de cette étude. Ça ne veut pas dire que c'est sans effet, seulement qu'elle ne l'a pas testé. Une chose reste simple : plus la dose monte, plus le lendemain devient compliqué pour ton corps comme pour ta séance.
+
+## Pourquoi une soirée joue aussi sur le sommeil et les repas ?
+
+Parce qu'une grosse soirée, c'est souvent une nuit courte, un petit-déjeuner sauté et une séance annulée. Ces effets indirects comptent aussi. Dans une petite étude sur 13 adultes, une nuit complète sans dormir a réduit la synthèse des protéines du muscle de 18 % le lendemain (Lamon et al., 2021). Elle ne porte pas sur l'alcool, mais elle rappelle qu'une nuit blanche n'est pas neutre. On développe le sujet dans sommeil et muscle.
+
+Côté calories, l'alcool apporte environ 7 kcal par gramme, soit environ 70 kcal pour un verre standard, sans compter le sucre des mélanges. Ces calories ne remplacent pas un repas : si tu cherches à prendre du poids, ne les compte pas comme ton dîner.
+
+## Comment gérer une soirée sans jeter ta semaine ?
+
+Prépare ta journée à l'avance, et décide de ce que tu feras le lendemain. Rien de compliqué :
+
+- Mange un vrai repas avant de sortir. Il compte aussi dans ton total de la journée.
+
+- Bois de l'eau entre les verres. Ça ralentit le rythme sans te mettre à part.
+
+- Si tu le peux, garde la grosse soirée loin de ta séance dure. L'étude a testé l'alcool après l'effort. Séparer les deux reste donc une précaution logique, même si elle n'a pas été testée comme telle.
+
+- Le lendemain, garde tes repères. Eau, repas normaux, et un coucher plus tôt.
+
+- Ne te punis pas. Pas besoin de sauter un repas ni de faire une séance plus dure pour compenser. Ton poids et ta santé n'y gagnent rien.
+
+Si l'appétit ne revient pas le lendemain, commence petit. Voici deux repas simples, faciles à avaler, et nos autres idées pour manger plus sans appétit :
+
+ | | Repas du lendemain | Calories | Protéines | Prix
+
+ | 200 g de fromage blanc, 60 g de flocons, 1 banane | 460 kcal | 25 g | ≈ 0,79 €
+
+ | 2 œufs et 100 g de pain | 410 kcal | 22 g | ≈ 0,83 €
+
+Valeurs calculées à partir de repères arrondis d'après la table Ciqual, prix indicatifs en supermarché discount. Avec BONGO, tu peux noter ces repas en une phrase et suivre ton eau, sans refaire le calcul. Mais si la journée est compliquée, ce n'est pas grave : le bilan du dimanche regarde ta semaine, pas ton samedi soir.
+
+## Existe-t-il un nombre de soirées sans conséquence ?
+
+Non. Aucune étude ne donne ce seuil, et personne ne peut te promettre qu'un nombre de verres ou de soirées est sans conséquence. Ce qui bouge vraiment tes résultats, c'est ce que tu fais la plupart du temps : les séances, les repas, le sommeil. Notre guide sur le temps qu'il faut pour prendre du muscle rappelle que la régularité compte sur plusieurs mois. Après une soirée, reprends à la prochaine séance, comme on l'explique pour rester motivé.
+
+Cet article parle uniquement de muscle et n'encourage pas à boire : si tu ne bois pas, ne change rien. Pour la santé, aucune dose d'alcool n'est sans risque, et l'alcool n'est pas pour les mineurs. Si tu as du mal à limiter ta consommation, ou si elle t'inquiète, parles-en à un médecin. Et si tu as bu, ne prends pas le volant, y compris le lendemain matin d'une grosse soirée.
+
+Questions fréquentes :
+- Peut-on boire une bière après la musculation ?
+  L'étude de Parr et al. (2014) a testé une forte dose, pas une bière. Elle ne permet donc pas de conclure pour un seul verre. Si tu bois, garde un vrai repas avec des protéines à côté.
+- L'alcool fait-il perdre du muscle ?
+  Rien n'indique qu'une soirée isolée fasse disparaître le muscle gagné. L'étude citée montre une synthèse plus basse pendant quelques heures après l'effort, mais elle n'a pas mesuré la masse musculaire sur plusieurs mois.
+- Faut-il s'entraîner le lendemain d'une soirée ?
+  Si tu as bien dormi et que tu te sens correct, une séance courte peut convenir. Si tu es encore fatigué ou mal, décale-la. Bois de l'eau et mange normalement.
+- Prendre des protéines annule-t-il l'effet de l'alcool ?
+  Non. Dans l'étude de Parr et al. (2014), la synthèse restait 24 % plus basse avec l'alcool, malgré 2 doses de 25 g de whey. Les protéines réduisent une partie de la baisse sans la supprimer.
